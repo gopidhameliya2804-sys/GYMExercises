@@ -1,5 +1,4 @@
 import Footer from './common/Footer'
-import Header from './common/header'
 import About from './pages/About';
 import Contact from './pages/Contact';
 import Exerciseslist from './pages/Exerciseslist';
@@ -21,7 +20,6 @@ function App() {
   return (
     <>
       <BrowserRouter>
-        <Header/>
         <Routes>
           <Route path='/' element={<Home/>}></Route>
           <Route path='/about' element={<About/>}></Route>
