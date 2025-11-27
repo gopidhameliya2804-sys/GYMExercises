@@ -14,12 +14,14 @@ import Exercisesbybodypart from './pages/Exercisesbybodypart';
 import Exrcisesbyequipment from './pages/Exrcisesbyequipment';
 import Exercisesbytarget from './pages/Exercisesbytarget';
 import Search from './pages/Search';
+import HeaderComponent from './common/HeaderComponent';
 
 function App() {
   
   return (
     <>
       <BrowserRouter>
+        <HeaderComponent/>
         <Routes>
           <Route path='/' element={<Home/>}></Route>
           <Route path='/about' element={<About/>}></Route>
