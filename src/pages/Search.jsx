@@ -61,7 +61,8 @@ function Search() {
               </div>
             </div>
             <Row>
-              {exercises.map((exercise) => {
+              {exercises ? (<>
+                {exercises.map((exercise) => {
                 return (
                   <>
                     <Col sm="6" md="4" className="mt-5">
@@ -97,6 +98,9 @@ function Search() {
                   </>
                 );
               })}
+              </>) : (<>
+                <p>Loading...</p>
+              </>)}
             </Row>
           </div>
         </section>

@@ -84,7 +84,8 @@ function Targetlist() {
                     <h4 className="widget_title" style={{ color: "#2d2d2d" }}>
                       Target List
                     </h4>
-                    {targetlist.map((value, index) => {
+                    {targetlist ? (<>
+                      {targetlist.map((value, index) => {
                       return (
                         <>
                           <ul className="list cat-list">
@@ -97,6 +98,9 @@ function Targetlist() {
                         </>
                       );
                     })}
+                    </>) : (<>
+                      <p>Loading...</p>
+                    </>)}
                   </aside>
                 </div>
               </div>
@@ -105,7 +109,8 @@ function Targetlist() {
                   <article className="blog_item">
                     <div className="blog_details">
                       <Row>
-                        {exercises.map((exercise , index) => {
+                        {exercises ? (<>
+                          {exercises.map((exercise , index) => {
                             return (
                               <>
                                 <Col sm="6" md="4" className="mt-2">
@@ -143,6 +148,9 @@ function Targetlist() {
                               </>
                             );
                         })}
+                        </>) : (<>
+                          <p>Loading...</p>
+                        </>)}
                         </Row>
                     </div>
                   </article>

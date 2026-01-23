@@ -115,13 +115,17 @@ function Exercisedetails() {
                     </p>
                     <p className="mt-3">
                       <b>Instructions :</b>
-                      {instructions.map((value) => {
+                      {instructions ? (<>
+                        {instructions.map((value) => {
                         return (
                           <>
                             <p><b>-</b> {value}</p>
                           </>
                         );
                       })}
+                      </>) : (<>
+                        <p>Loading...</p>
+                      </>)}
                     </p>
                   </div>
                 </div>

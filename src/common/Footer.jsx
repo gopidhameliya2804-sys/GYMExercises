@@ -54,7 +54,7 @@ function Footer() {
                                 <div className="footer-copy-right text-center">
                                     <p>
                                         {/* Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0. */}
-                                        Copyright &copy;{new Date().getFullYear()} All rights reserved | This template is made with <i className="fa fa-heart" aria-hidden="true" /> by <a href="https://colorlib.com" target="_blank" rel="noopener noreferrer">Colorlib</a>
+                                        Copyright &copy;{new Date().getFullYear()} All rights reserved 
                                         {/* Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0. */}
                                     </p>
                                 </div>

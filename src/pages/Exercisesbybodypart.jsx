@@ -89,7 +89,8 @@ function Exercisesbybodypart() {
                     <h4 className="widget_title" style={{ color: "#2d2d2d" }}>
                       BoaryPart List
                     </h4>
-                    {bodyaprtList.map((value, index) => {
+                    {bodyaprtList ? (<>
+                      {bodyaprtList.map((value, index) => {
                         return(
                             <>
                                <ul className="list cat-list">
@@ -101,6 +102,9 @@ function Exercisesbybodypart() {
                             </>
                         )
                     })}
+                    </>) : (<> 
+                      <p>Loading...</p>
+                    </>)}
                   </aside>
                 </div>
               </div>
@@ -109,7 +113,8 @@ function Exercisesbybodypart() {
                   <article className="blog_item">
                     <div className="blog_details">
                         <Row>
-                        {exercises.map((exercise , index) => {
+                        {exercises ? (<>
+                          {exercises.map((exercise , index) => {
                             return (
                               <>
                                 <Col sm="6" md="4" className="mt-2">
@@ -147,6 +152,9 @@ function Exercisesbybodypart() {
                               </>
                             );
                         })}
+                        </>) : (<>
+                          <p>Loading...</p>
+                        </>)}
                         </Row>
                     </div>
                   </article>
